@@ -1,0 +1,5 @@
+{
+  "name": "AirCal",
+  "description": "A premium mobile-first calorie tracking web app with local gemma-4 meal analysis.",
+  "requestFramePermissions": ["camera"]
+}
